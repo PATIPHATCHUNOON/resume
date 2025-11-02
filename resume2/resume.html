@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume - Patipaht Chunoon</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">My Resume</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section id="about" class="text-center" data-animate>
+    <div class="container">
+      <img src="pro.jpg" alt="Profile" class="profile-img mb-4">
+      <h1>Patipaht Chunoon</h1>
+      <em>Information Technology Student</em>
+      <h5>Faculty of Engineering and Technology</h5>
+      <p><a href="http://pim.ac.th" target="_blank">Panyapiwat Institute of Management</a></p>
+      <hr>
+      <p class="lead mx-auto" style="max-width:700px;">
+        I am a motivated IT student passionate about IoT, web development, and database systems. 
+        I enjoy building real-world technology solutions that connect devices and data seamlessly.
+      </p>
+    </div>
+  </section>
+
+  <section id="education" data-animate>
+    <div class="container text-center">
+      <h2>Education</h2>
+      <hr>
+      <p><strong>Bachelor of Engineering in Information Technology</strong></p>
+      <p>Panyapiwat Institute of Management (PIM)</p>
+      <p>Expected Graduation: 2026</p>
+    </div>
+  </section>
+
+
+  <section id="skills" class="bg-light" data-animate>
+    <div class="container">
+      <h2 class="text-center mb-4">Skills</h2>
+      <hr>
+      <div class="row">
+        <div class="col-md-6">
+          <ul>
+            <li>Programming: C, Java, Python, SQL</li>
+            <li>Web Development: HTML, CSS, JavaScript, Bootstrap</li>
+          </ul>
+        </div>
+        <div class="col-md-6">
+          <ul>
+            <li>Database: MySQL, Firebase</li>
+            <li>Tools: GitHub, Visual Studio Code, NetBeans, XAMPP</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" data-animate>
+    <div class="container">
+      <h2 class="text-center mb-4">Projects</h2>
+      <hr>
+      <div class="row g-4">
+
+        <div class="col-md-6">
+          <div class="card p-4 h-100">
+            <h5 class="fw-bold">IoT Smart Keycard System</h5>
+            <p>Developed an IoT-based keycard system integrated with Google Sheet, Firebase, Telegram, and Google Drive.</p>
+            <ul>
+              <li>Captured user card ID, timestamp, and image for security tracking.</li>
+              <li>Real-time alert notifications via Telegram when access detected.</li>
+            </ul>
+          </div>
+        </div>
+
+
+        <div class="col-md-6">
+          <div class="card p-4 h-100">
+            <h5 class="fw-bold">Database & GUI System (Check-in/Check-out Management)</h5>
+            <p>Designed and developed a GUI application using NetBeans with login and keycard authentication.</p>
+            <ul>
+              <li>Built and managed backend database using XAMPP (MySQL).</li>
+              <li>Implemented user authentication and check-in/out management system.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="bg-light" data-animate>
+    <div class="container text-center">
+      <h2>Contact</h2>
+      <hr>
+      <ol class="text-start d-inline-block">
+        <li>Email: patipaht <img src="icon.png" width="15"> pim.ac.th</li>
+        <li>Phone: 099-999-9999</li>
+        <li>Address: Japan, Bangkok</li> 
+        <li>GitHub: <a href="https://github.com/PATIPHATCHUNOON" target="_blank">github.com/PATIPHATCHUNOON</a></li>
+      </ol>
+    </div>
+  </section>
+
+  <footer class="text-center">
+    <p>&copy; 2025 Patipaht Chunoon | Built with HTML, CSS & Bootstrap</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+
+    const elements = document.querySelectorAll('[data-animate]');
+    function showOnScroll() {
+      elements.forEach(el => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight - 100) {
+          el.classList.add('active');
+        }
+      });
+    }
+    window.addEventListener('scroll', showOnScroll);
+    showOnScroll();
+  </script>
+</body>
+</html>
